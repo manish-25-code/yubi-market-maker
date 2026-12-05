@@ -3,7 +3,7 @@
 **Author:** Manish Sehrawat  
 **Roll Number:** 23BSA10086  
 **Problem ID:** Problem 3 – Adversarial Market-Making Agent  
-**Repository:** <GITHUB URL>
+**Repository:** https://github.com/manish-25-code/yubi-market-maker
 
 ## 1. Problem Definition
 
